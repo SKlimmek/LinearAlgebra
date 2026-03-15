@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+lib/
+
+# Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+
+# Optional: VS Code
+.vscode/
